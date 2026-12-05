@@ -425,7 +425,7 @@ body.no-emblems .contact-motif{display:none}
 .footer-social{display:flex;justify-content:center;gap:14px;margin-top:1.1em}
 .footer-col .footer-social a{display:inline-flex;margin:0;opacity:.85;transition:opacity .25s,transform .25s}
 .footer-col .footer-social a:hover{opacity:1;transform:translateY(-2px)}
-.footer-social img{display:block;width:26px;height:26px}
+.site-footer .footer-top .footer-social img{display:block;width:26px;height:26px;max-width:none}
 .footer-bottom{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:30px;color:var(--ink-mute);font-size:calc(14px * var(--scale))}
 
 /* Homepage footer only (scoped to .footer-home) */
